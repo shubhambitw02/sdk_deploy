@@ -1,0 +1,3 @@
+[MultiPkt] Duplicate packet ID: 1
+[MultiPkt] Frame 3 timeout, auto-cleared
+PASS 100 early exits, out-of-order assembly, duplicate rejection, expiry and frame ID reuse

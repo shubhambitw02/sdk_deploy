@@ -1,0 +1,1 @@
+bash src/S10_sdk_deploy/build-s10.sh 8 

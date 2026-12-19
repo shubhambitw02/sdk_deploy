@@ -1,0 +1,1 @@
+colcon build --packages-up-to s10_sdk_deploy --cmake-args -DBUILD_PLATFORM=x86 
