@@ -1,0 +1,692 @@
+[0.012s] Invoking command in '/tmp/candidate/build/drdds': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /tmp/candidate/src/drdds -G Unix Makefiles -DBUILD_PLATFORM=x86 -DS10_PIPELINE=ON -DCMAKE_INSTALL_PREFIX=/tmp/candidate/install/drdds
+[0.065s] -- The C compiler identification is GNU 11.4.0
+[0.121s] -- The CXX compiler identification is GNU 11.4.0
+[0.128s] -- Detecting C compiler ABI info
+[0.198s] -- Detecting C compiler ABI info - done
+[0.205s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.205s] -- Detecting C compile features
+[0.206s] -- Detecting C compile features - done
+[0.209s] -- Detecting CXX compiler ABI info
+[0.288s] -- Detecting CXX compiler ABI info - done
+[0.295s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.295s] -- Detecting CXX compile features
+[0.296s] -- Detecting CXX compile features - done
+[0.298s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.420s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.500s] -- Found rosidl_default_generators: 1.2.1 (/opt/ros/humble/share/rosidl_default_generators/cmake)
+[0.503s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.508s] -- Found rosidl_adapter: 3.1.10 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.539s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.580s] -- Found geometry_msgs: 4.9.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[0.620s] -- Found sensor_msgs: 4.9.2 (/opt/ros/humble/share/sensor_msgs/cmake)
+[0.643s] -- Found rclcpp: 16.0.23 (/opt/ros/humble/share/rclcpp/cmake)
+[0.699s] -- Found rmw_implementation_cmake: 6.1.4 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.701s] -- Found rmw_fastrtps_cpp: 6.2.11 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.796s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.811s] -- Found FastRTPS: /opt/ros/humble/include  
+[0.841s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.850s] -- Looking for pthread.h
+[0.946s] -- Looking for pthread.h - found
+[0.948s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.025s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.026s] -- Found Threads: TRUE  
+[1.441s] -- Found ament_cmake_ros: 0.10.1 (/opt/ros/humble/share/ament_cmake_ros/cmake)
+[1.583s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.761s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.781s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6") 
+[1.782s] -- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)
+[1.803s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5") 
+[1.803s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.803s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10
+[1.803s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.10.so
+[1.822s] -- Found PythonExtra: .so  
+[1.958s] -- Configuring done
+[2.071s] -- Generating done
+[2.099s] -- Build files have been written to: /tmp/candidate/build/drdds
+[2.114s] Invoked command in '/tmp/candidate/build/drdds' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake /tmp/candidate/src/drdds -G Unix Makefiles -DBUILD_PLATFORM=x86 -DS10_PIPELINE=ON -DCMAKE_INSTALL_PREFIX=/tmp/candidate/install/drdds
+[2.115s] Invoking command in '/tmp/candidate/build/drdds': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /tmp/candidate/build/drdds
+[2.197s] [  2%] Generating batch.stamp
+[2.204s] [  5%] Building CXX object s10/interface/CMakeFiles/interface.dir/Unity/unity_0_cxx.cxx.o
+[2.217s] [  5%] Built target ament_cmake_python_copy_drdds
+[2.234s] [  8%] Generating C++ code for ROS interfaces
+[2.716s] running egg_info
+[2.716s] creating drdds.egg-info
+[2.716s] writing drdds.egg-info/PKG-INFO
+[2.716s] writing dependency_links to drdds.egg-info/dependency_links.txt
+[2.716s] writing top-level names to drdds.egg-info/top_level.txt
+[2.716s] writing manifest file 'drdds.egg-info/SOURCES.txt'
+[2.716s] reading manifest file 'drdds.egg-info/SOURCES.txt'
+[2.716s] writing manifest file 'drdds.egg-info/SOURCES.txt'
+[2.820s] [  8%] Built target ament_cmake_python_build_drdds_egg
+[3.612s] [ 10%] Linking CXX static library libinterface.a
+[3.694s] [ 10%] Built target interface
+[4.074s] [ 10%] Built target drdds_batch
+[4.128s] [ 13%] Built target drdds__rs
+[4.155s] [ 16%] Building C object CMakeFiles/drdds__rosidl_generator_c.dir/Unity/unity_0_c.c.o
+[4.375s] [ 16%] Built target drdds__cpp
+[4.429s] [ 18%] Building CXX object s10/CMakeFiles/transport.dir/Unity/unity_0_cxx.cxx.o
+[4.438s] [ 21%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/Unity/unity_0_cxx.cxx.o
+[4.453s] [ 24%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx.o
+[4.601s] [ 27%] Linking C shared library libdrdds__rosidl_generator_c.so
+[4.751s] [ 29%] Built target drdds__rosidl_generator_c
+[4.803s] [ 32%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_cpp.dir/Unity/unity_0_cxx.cxx.o
+[5.476s] [ 35%] Linking CXX shared library libdrdds__rosidl_typesupport_cpp.so
+[5.488s] [ 37%] Linking CXX shared library libdrdds__rosidl_typesupport_introspection_cpp.so
+[5.512s] [ 40%] Linking CXX shared library libdrdds__rosidl_typesupport_fastrtps_cpp.so
+[5.534s] [ 43%] Built target drdds__rosidl_typesupport_cpp
+[5.561s] [ 45%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/Unity/unity_0_cxx.cxx.o
+[5.610s] [ 48%] Built target drdds__rosidl_typesupport_introspection_cpp
+[5.626s] [ 51%] Built target drdds__rosidl_typesupport_fastrtps_cpp
+[5.642s] [ 54%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/Unity/unity_0_c.c.o
+[5.664s] [ 56%] Building CXX object CMakeFiles/drdds__rosidl_typesupport_c.dir/Unity/unity_0_cxx.cxx.o
+[5.707s] [ 59%] Linking CXX shared library libdrdds__rosidl_typesupport_c.so
+[5.751s] [ 62%] Linking C shared library libdrdds__rosidl_typesupport_introspection_c.so
+[5.754s] [ 64%] Built target drdds__rosidl_typesupport_c
+[5.788s] [ 67%] Built target drdds__rosidl_typesupport_introspection_c
+[6.153s] [ 70%] Linking CXX shared library libdrdds__rosidl_typesupport_fastrtps_c.so
+[6.243s] [ 72%] Built target drdds__rosidl_typesupport_fastrtps_c
+[6.264s] [ 72%] Built target drdds
+[6.465s] [ 75%] Built target drdds__py
+[6.490s] [ 78%] Building C object CMakeFiles/drdds__rosidl_generator_py.dir/Unity/unity_0_c.c.o
+[6.846s] [ 81%] Linking C shared library rosidl_generator_py/drdds/libdrdds__rosidl_generator_py.so
+[6.895s] [ 81%] Built target drdds__rosidl_generator_py
+[6.930s] [ 83%] Building C object CMakeFiles/drdds__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/drdds/_drdds_s.ep.rosidl_typesupport_fastrtps_c.c.o
+[6.931s] [ 86%] Building C object CMakeFiles/drdds__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/drdds/_drdds_s.ep.rosidl_typesupport_introspection_c.c.o
+[6.944s] [ 89%] Building C object CMakeFiles/drdds__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/drdds/_drdds_s.ep.rosidl_typesupport_c.c.o
+[7.133s] [ 94%] Linking C shared library rosidl_generator_py/drdds/drdds_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[7.133s] [ 94%] Linking C shared library rosidl_generator_py/drdds/drdds_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[7.148s] [ 97%] Linking C shared library rosidl_generator_py/drdds/drdds_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[7.182s] [ 97%] Built target drdds__rosidl_typesupport_introspection_c__pyext
+[7.185s] [ 97%] Built target drdds__rosidl_typesupport_fastrtps_c__pyext
+[7.194s] [ 97%] Built target drdds__rosidl_typesupport_c__pyext
+[8.639s] [ 97%] Built target transport
+[8.659s] [ 97%] Built target s10_controller_objects
+[8.756s] [ 97%] Built target wait_objects
+[8.776s] [100%] Linking CXX executable rl_deploy
+[9.006s] [100%] Built target rl_deploy
+[9.018s] Invoked command in '/tmp/candidate/build/drdds' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /tmp/candidate/build/drdds
+[9.029s] Invoking command in '/tmp/candidate/build/drdds': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /tmp/candidate/build/drdds
+[9.037s] -- Install configuration: ""
+[9.038s] -- Installing: /tmp/candidate/install/drdds/share/ament_index/resource_index/rosidl_interfaces/drdds
+[9.038s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds
+[9.039s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv
+[9.039s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail
+[9.039s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__functions.c
+[9.040s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.h
+[9.040s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__struct.h
+[9.040s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__functions.h
+[9.041s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/std_srv_int32.h
+[9.041s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg
+[9.041s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/battery_data.h
+[9.042s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail
+[9.042s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__struct.h
+[9.042s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__functions.c
+[9.043s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__functions.h
+[9.043s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__functions.c
+[9.043s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__functions.c
+[9.044s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__functions.h
+[9.044s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__functions.h
+[9.044s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__functions.c
+[9.044s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.h
+[9.044s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__struct.h
+[9.045s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__struct.h
+[9.045s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__functions.h
+[9.045s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__struct.h
+[9.045s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.h
+[9.046s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.h
+[9.046s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__struct.h
+[9.046s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__struct.h
+[9.047s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.h
+[9.047s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__struct.h
+[9.047s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.h
+[9.047s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__functions.c
+[9.047s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__functions.c
+[9.048s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__struct.h
+[9.048s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__struct.h
+[9.048s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.h
+[9.049s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__functions.c
+[9.049s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.h
+[9.049s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.h
+[9.049s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__functions.h
+[9.049s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__functions.h
+[9.050s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__struct.h
+[9.050s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__functions.c
+[9.050s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.h
+[9.050s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__functions.c
+[9.050s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__functions.h
+[9.051s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.h
+[9.051s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.h
+[9.051s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__struct.h
+[9.051s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.h
+[9.052s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__functions.h
+[9.052s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__struct.h
+[9.052s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__functions.c
+[9.052s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__functions.c
+[9.053s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.h
+[9.053s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__functions.h
+[9.053s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__functions.c
+[9.054s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__struct.h
+[9.054s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.h
+[9.054s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__functions.c
+[9.054s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__functions.h
+[9.055s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__functions.h
+[9.055s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.h
+[9.055s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__functions.h
+[9.055s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__functions.c
+[9.055s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__functions.h
+[9.055s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__struct.h
+[9.056s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__functions.c
+[9.056s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__functions.h
+[9.056s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__struct.h
+[9.056s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__functions.h
+[9.056s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__struct.h
+[9.056s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__struct.h
+[9.057s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__struct.h
+[9.057s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.h
+[9.057s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__functions.c
+[9.057s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.h
+[9.057s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__functions.c
+[9.057s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.h
+[9.057s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__functions.c
+[9.057s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.h
+[9.058s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__functions.c
+[9.058s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__functions.h
+[9.058s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__functions.h
+[9.058s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__functions.h
+[9.058s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__functions.h
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__functions.h
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__struct.h
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__functions.c
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__struct.h
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.h
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/robot_status.h
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/battery_data_value.h
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/imu_data.h
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/steer.h
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joint_value.h
+[9.059s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/meta_type.h
+[9.060s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joints_data_value.h
+[9.060s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/std_status.h
+[9.060s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joint_cmd_value.h
+[9.060s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/steer_value.h
+[9.060s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/rosidl_generator_c__visibility_control.h
+[9.060s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joints_data_cmd_value.h
+[9.060s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/std_msg_int32.h
+[9.060s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/gamepad_data.h
+[9.061s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joints_data.h
+[9.061s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joints_data_cmd.h
+[9.061s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joint_data.h
+[9.061s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/imu_data_value.h
+[9.061s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/std_msg_float32.h
+[9.061s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joint_data_cmd.h
+[9.062s] -- Installing: /tmp/candidate/install/drdds/share/drdds/environment/library_path.sh
+[9.062s] -- Installing: /tmp/candidate/install/drdds/share/drdds/environment/library_path.dsv
+[9.062s] -- Installing: /tmp/candidate/install/drdds/lib/libdrdds__rosidl_generator_c.so
+[9.062s] -- Set runtime path of "/tmp/candidate/install/drdds/lib/libdrdds__rosidl_generator_c.so" to ""
+[9.063s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds
+[9.063s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/srv
+[9.063s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail
+[9.063s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_fastrtps_c.h
+[9.063s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/msg
+[9.064s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail
+[9.064s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_c.h
+[9.064s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_fastrtps_c.h
+[9.064s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_fastrtps_c.h
+[9.064s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_c.h
+[9.065s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_c.h
+[9.065s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_fastrtps_c.h
+[9.065s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_fastrtps_c.h
+[9.066s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_c.h
+[9.066s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_fastrtps_c.h
+[9.066s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_fastrtps_c.h
+[9.066s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_c.h
+[9.066s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_fastrtps_c.h
+[9.066s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_fastrtps_c.h
+[9.066s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_fastrtps_c.h
+[9.066s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_fastrtps_c.h
+[9.066s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_c.h
+[9.066s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_fastrtps_c.h
+[9.067s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_fastrtps_c.h
+[9.067s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_fastrtps_c.h
+[9.067s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_fastrtps_c.h
+[9.068s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[9.068s] -- Installing: /tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_c.so
+[9.068s] -- Set runtime path of "/tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_c.so" to ""
+[9.068s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds
+[9.069s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/srv
+[9.069s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail
+[9.069s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.c
+[9.069s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_introspection_c.h
+[9.069s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/msg
+[9.070s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail
+[9.070s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.c
+[9.070s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_introspection_c.h
+[9.070s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_introspection_c.h
+[9.070s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.c
+[9.071s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_introspection_c.h
+[9.071s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_introspection_c.h
+[9.071s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.c
+[9.071s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.c
+[9.071s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.c
+[9.072s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.c
+[9.072s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_introspection_c.h
+[9.072s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_introspection_c.h
+[9.072s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_introspection_c.h
+[9.072s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_introspection_c.h
+[9.072s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_introspection_c.h
+[9.073s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_introspection_c.h
+[9.073s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_introspection_c.h
+[9.073s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.c
+[9.073s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_introspection_c.h
+[9.073s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_introspection_c.h
+[9.074s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.c
+[9.074s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.c
+[9.074s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.c
+[9.074s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.c
+[9.075s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.c
+[9.075s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_introspection_c.h
+[9.075s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_introspection_c.h
+[9.075s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.c
+[9.075s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.c
+[9.075s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.c
+[9.076s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_introspection_c.h
+[9.076s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.c
+[9.076s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_introspection_c.h
+[9.076s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_introspection_c.h
+[9.077s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.c
+[9.077s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_introspection_c.h
+[9.077s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.c
+[9.077s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.c
+[9.077s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.c
+[9.077s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_introspection_c.h
+[9.077s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[9.077s] -- Installing: /tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_c.so
+[9.077s] -- Set runtime path of "/tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_c.so" to ""
+[9.078s] -- Installing: /tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_c.so
+[9.078s] -- Set runtime path of "/tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_c.so" to ""
+[9.078s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds
+[9.078s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/srv
+[9.078s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail
+[9.078s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__struct.hpp
+[9.079s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__traits.hpp
+[9.079s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.hpp
+[9.079s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__builder.hpp
+[9.079s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/std_srv_int32.hpp
+[9.079s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/msg
+[9.080s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/std_msg_float32.hpp
+[9.080s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/imu_data.hpp
+[9.080s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/battery_data.hpp
+[9.080s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail
+[9.081s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__builder.hpp
+[9.081s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__builder.hpp
+[9.081s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__traits.hpp
+[9.081s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__traits.hpp
+[9.081s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__traits.hpp
+[9.081s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.hpp
+[9.082s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__traits.hpp
+[9.082s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.hpp
+[9.082s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__struct.hpp
+[9.082s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__builder.hpp
+[9.082s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__builder.hpp
+[9.083s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__traits.hpp
+[9.083s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__struct.hpp
+[9.083s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__struct.hpp
+[9.083s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__traits.hpp
+[9.083s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__struct.hpp
+[9.083s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__traits.hpp
+[9.084s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.hpp
+[9.084s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__builder.hpp
+[9.084s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__traits.hpp
+[9.084s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.hpp
+[9.084s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.hpp
+[9.085s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.hpp
+[9.085s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__struct.hpp
+[9.085s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__struct.hpp
+[9.085s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__struct.hpp
+[9.085s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.hpp
+[9.085s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__builder.hpp
+[9.086s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__struct.hpp
+[9.086s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__struct.hpp
+[9.087s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__builder.hpp
+[9.087s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__traits.hpp
+[9.087s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__builder.hpp
+[9.087s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__traits.hpp
+[9.087s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__struct.hpp
+[9.088s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__traits.hpp
+[9.088s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__builder.hpp
+[9.088s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.hpp
+[9.088s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.hpp
+[9.088s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__traits.hpp
+[9.088s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.hpp
+[9.089s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__struct.hpp
+[9.089s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.hpp
+[9.089s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__builder.hpp
+[9.089s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__struct.hpp
+[9.089s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__traits.hpp
+[9.090s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__builder.hpp
+[9.090s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.hpp
+[9.090s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__traits.hpp
+[9.090s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__traits.hpp
+[9.090s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.hpp
+[9.090s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__builder.hpp
+[9.090s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__traits.hpp
+[9.091s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__builder.hpp
+[9.091s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__struct.hpp
+[9.091s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__traits.hpp
+[9.091s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__traits.hpp
+[9.091s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__struct.hpp
+[9.092s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__builder.hpp
+[9.092s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__traits.hpp
+[9.092s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__struct.hpp
+[9.092s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__struct.hpp
+[9.092s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__struct.hpp
+[9.092s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.hpp
+[9.092s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__builder.hpp
+[9.093s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.hpp
+[9.093s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__struct.hpp
+[9.093s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__builder.hpp
+[9.093s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__builder.hpp
+[9.093s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.hpp
+[9.093s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.hpp
+[9.094s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__struct.hpp
+[9.094s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.hpp
+[9.094s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__builder.hpp
+[9.094s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__builder.hpp
+[9.094s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__traits.hpp
+[9.094s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__builder.hpp
+[9.095s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__struct.hpp
+[9.095s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.hpp
+[9.095s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.hpp
+[9.095s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/std_status.hpp
+[9.095s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joint_data.hpp
+[9.096s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/steer.hpp
+[9.096s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/rosidl_generator_cpp__visibility_control.hpp
+[9.096s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joints_data.hpp
+[9.096s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joints_data_cmd.hpp
+[9.096s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/meta_type.hpp
+[9.096s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/battery_data_value.hpp
+[9.096s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joints_data_value.hpp
+[9.096s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/gamepad_data.hpp
+[9.097s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/robot_status.hpp
+[9.097s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joint_cmd_value.hpp
+[9.097s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joints_data_cmd_value.hpp
+[9.097s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joint_data_cmd.hpp
+[9.097s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/std_msg_int32.hpp
+[9.097s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/joint_value.hpp
+[9.098s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/imu_data_value.hpp
+[9.098s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/steer_value.hpp
+[9.098s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds
+[9.098s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/srv
+[9.098s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail
+[9.098s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/dds_fastrtps
+[9.099s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_fastrtps_cpp.hpp
+[9.099s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/msg
+[9.099s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail
+[9.099s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[9.099s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_fastrtps_cpp.hpp
+[9.100s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_fastrtps_cpp.hpp
+[9.100s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_fastrtps_cpp.hpp
+[9.100s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_fastrtps_cpp.hpp
+[9.100s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_fastrtps_cpp.hpp
+[9.100s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp
+[9.101s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_fastrtps_cpp.hpp
+[9.101s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_fastrtps_cpp.hpp
+[9.101s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_fastrtps_cpp.hpp
+[9.101s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_fastrtps_cpp.hpp
+[9.101s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_fastrtps_cpp.hpp
+[9.101s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_fastrtps_cpp.hpp
+[9.101s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_fastrtps_cpp.hpp
+[9.101s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_fastrtps_cpp.hpp
+[9.102s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_fastrtps_cpp.hpp
+[9.102s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_fastrtps_cpp.hpp
+[9.102s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_fastrtps_cpp.hpp
+[9.102s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/dds_fastrtps
+[9.102s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_fastrtps_cpp.hpp
+[9.103s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_fastrtps_cpp.hpp
+[9.103s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[9.103s] -- Installing: /tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_cpp.so
+[9.103s] -- Set runtime path of "/tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_fastrtps_cpp.so" to ""
+[9.103s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds
+[9.104s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/srv
+[9.104s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail
+[9.104s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__type_support.cpp
+[9.104s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/srv/detail/std_srv_int32__rosidl_typesupport_introspection_cpp.hpp
+[9.104s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/msg
+[9.104s] -- Up-to-date: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail
+[9.105s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__rosidl_typesupport_introspection_cpp.hpp
+[9.105s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__rosidl_typesupport_introspection_cpp.hpp
+[9.105s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__rosidl_typesupport_introspection_cpp.hpp
+[9.105s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__rosidl_typesupport_introspection_cpp.hpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__rosidl_typesupport_introspection_cpp.hpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__type_support.cpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__rosidl_typesupport_introspection_cpp.hpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__rosidl_typesupport_introspection_cpp.hpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data__type_support.cpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__rosidl_typesupport_introspection_cpp.hpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_cmd_value__type_support.cpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd_value__type_support.cpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__rosidl_typesupport_introspection_cpp.hpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/robot_status__type_support.cpp
+[9.106s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__rosidl_typesupport_introspection_cpp.hpp
+[9.107s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__rosidl_typesupport_introspection_cpp.hpp
+[9.107s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_status__type_support.cpp
+[9.107s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__rosidl_typesupport_introspection_cpp.hpp
+[9.107s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__rosidl_typesupport_introspection_cpp.hpp
+[9.107s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__rosidl_typesupport_introspection_cpp.hpp
+[9.107s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__type_support.cpp
+[9.108s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__rosidl_typesupport_introspection_cpp.hpp
+[9.108s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__type_support.cpp
+[9.108s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__rosidl_typesupport_introspection_cpp.hpp
+[9.108s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer_value__type_support.cpp
+[9.109s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_value__rosidl_typesupport_introspection_cpp.hpp
+[9.109s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/gamepad_data__type_support.cpp
+[9.109s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__type_support.cpp
+[9.109s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_int32__type_support.cpp
+[9.109s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/std_msg_float32__type_support.cpp
+[9.109s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data_value__type_support.cpp
+[9.109s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data__type_support.cpp
+[9.110s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/imu_data_value__type_support.cpp
+[9.110s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data_cmd__rosidl_typesupport_introspection_cpp.hpp
+[9.110s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joint_data__type_support.cpp
+[9.110s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_cmd__type_support.cpp
+[9.110s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/meta_type__type_support.cpp
+[9.110s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/steer__rosidl_typesupport_introspection_cpp.hpp
+[9.111s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/joints_data_value__type_support.cpp
+[9.111s] -- Installing: /tmp/candidate/install/drdds/include/drdds/drdds/msg/detail/battery_data__rosidl_typesupport_introspection_cpp.hpp
+[9.111s] -- Installing: /tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_cpp.so
+[9.111s] -- Set runtime path of "/tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_introspection_cpp.so" to ""
+[9.111s] -- Installing: /tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_cpp.so
+[9.111s] -- Set runtime path of "/tmp/candidate/install/drdds/lib/libdrdds__rosidl_typesupport_cpp.so" to ""
+[9.112s] -- Installing: /tmp/candidate/install/drdds/share/drdds/environment/pythonpath.sh
+[9.112s] -- Installing: /tmp/candidate/install/drdds/share/drdds/environment/pythonpath.dsv
+[9.112s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds-1.2.0-py3.10.egg-info
+[9.112s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds-1.2.0-py3.10.egg-info/PKG-INFO
+[9.112s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds-1.2.0-py3.10.egg-info/dependency_links.txt
+[9.112s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds-1.2.0-py3.10.egg-info/SOURCES.txt
+[9.113s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds-1.2.0-py3.10.egg-info/top_level.txt
+[9.113s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds
+[9.113s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/__init__.py
+[9.113s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/_drdds_s.ep.rosidl_typesupport_fastrtps_c.c
+[9.113s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/libdrdds__rosidl_generator_py.so
+[9.113s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/srv
+[9.114s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/srv/__init__.py
+[9.114s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/srv/_std_srv_int32_s.c
+[9.114s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/srv/_std_srv_int32.py
+[9.114s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg
+[9.114s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_gamepad_data.py
+[9.114s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer_value_s.c
+[9.115s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer.py
+[9.115s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_int32_s.c
+[9.115s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data_value_s.c
+[9.115s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_float32_s.c
+[9.115s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd_value.py
+[9.115s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_value_s.c
+[9.116s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd.py
+[9.116s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data_s.c
+[9.116s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/__init__.py
+[9.116s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data_cmd_s.c
+[9.116s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_status.py
+[9.116s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd_value_s.c
+[9.116s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer_value.py
+[9.116s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_gamepad_data_s.c
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_meta_type.py
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd_s.c
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data_value_s.c
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_robot_status.py
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_meta_type_s.c
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_value.py
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_float32.py
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_robot_status_s.c
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer_s.c
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data_value.py
+[9.117s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data_cmd.py
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data.py
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_status_s.c
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data.py
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_int32.py
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data_value.py
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_cmd_value_s.c
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data.py
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data.py
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_s.c
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data_s.c
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_cmd_value.py
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_value_s.c
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_value.py
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data_s.c
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/_drdds_s.ep.rosidl_typesupport_introspection_c.c
+[9.118s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/_drdds_s.ep.rosidl_typesupport_c.c
+[9.176s] Listing '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds'...
+[9.176s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/__init__.py'...
+[9.176s] Listing '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg'...
+[9.176s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/__init__.py'...
+[9.176s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data.py'...
+[9.176s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_battery_data_value.py'...
+[9.176s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_gamepad_data.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_imu_data_value.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_cmd_value.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_data_cmd.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joint_value.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_cmd_value.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_joints_data_value.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_meta_type.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_robot_status.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_float32.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_msg_int32.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_std_status.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/msg/_steer_value.py'...
+[9.177s] Listing '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/srv'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/srv/__init__.py'...
+[9.177s] Compiling '/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/srv/_std_srv_int32.py'...
+[9.181s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so
+[9.181s] -- Set runtime path of "/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_fastrtps_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.181s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so
+[9.182s] -- Set runtime path of "/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_introspection_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.182s] -- Installing: /tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so
+[9.182s] -- Set runtime path of "/tmp/candidate/install/drdds/local/lib/python3.10/dist-packages/drdds/drdds_s__rosidl_typesupport_c.cpython-310-x86_64-linux-gnu.so" to ""
+[9.182s] -- Installing: /tmp/candidate/install/drdds/lib/libdrdds__rosidl_generator_py.so
+[9.183s] -- Set runtime path of "/tmp/candidate/install/drdds/lib/libdrdds__rosidl_generator_py.so" to ""
+[9.183s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust
+[9.183s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust/src
+[9.184s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust/src/srv.rs
+[9.184s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust/src/lib.rs
+[9.184s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust/src/srv
+[9.184s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust/src/srv/rmw.rs
+[9.184s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust/src/msg.rs
+[9.185s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust/src/msg
+[9.185s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust/src/msg/rmw.rs
+[9.185s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust/build.rs
+[9.185s] -- Installing: /tmp/candidate/install/drdds/share/drdds/rust/Cargo.toml
+[9.186s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/BatteryData.idl
+[9.186s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/BatteryDataValue.idl
+[9.186s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/GamepadData.idl
+[9.186s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/ImuData.idl
+[9.187s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/ImuDataValue.idl
+[9.187s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointCmdValue.idl
+[9.187s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointData.idl
+[9.187s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointDataCmd.idl
+[9.187s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointValue.idl
+[9.188s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointsData.idl
+[9.188s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointsDataCmd.idl
+[9.188s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointsDataCmdValue.idl
+[9.188s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointsDataValue.idl
+[9.189s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/MetaType.idl
+[9.189s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/RobotStatus.idl
+[9.189s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/StdMsgFloat32.idl
+[9.189s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/StdMsgInt32.idl
+[9.189s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/StdStatus.idl
+[9.190s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/Steer.idl
+[9.190s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/SteerValue.idl
+[9.190s] -- Installing: /tmp/candidate/install/drdds/share/drdds/srv/StdSrvInt32.idl
+[9.191s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/BatteryData.msg
+[9.191s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/BatteryDataValue.msg
+[9.191s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/GamepadData.msg
+[9.191s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/ImuData.msg
+[9.192s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/ImuDataValue.msg
+[9.192s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointCmdValue.msg
+[9.192s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointData.msg
+[9.192s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointDataCmd.msg
+[9.193s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointValue.msg
+[9.193s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointsData.msg
+[9.193s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointsDataCmd.msg
+[9.193s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointsDataCmdValue.msg
+[9.194s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/JointsDataValue.msg
+[9.194s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/MetaType.msg
+[9.194s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/RobotStatus.msg
+[9.194s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/StdMsgFloat32.msg
+[9.194s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/StdMsgInt32.msg
+[9.195s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/StdStatus.msg
+[9.195s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/Steer.msg
+[9.195s] -- Installing: /tmp/candidate/install/drdds/share/drdds/msg/SteerValue.msg
+[9.195s] -- Installing: /tmp/candidate/install/drdds/share/drdds/srv/StdSrvInt32.srv
+[9.196s] -- Installing: /tmp/candidate/install/drdds/share/drdds/srv/StdSrvInt32_Request.msg
+[9.196s] -- Installing: /tmp/candidate/install/drdds/share/drdds/srv/StdSrvInt32_Response.msg
+[9.196s] -- Installing: /tmp/candidate/install/drdds/share/ament_index/resource_index/package_run_dependencies/drdds
+[9.197s] -- Installing: /tmp/candidate/install/drdds/share/ament_index/resource_index/parent_prefix_path/drdds
+[9.197s] -- Installing: /tmp/candidate/install/drdds/share/drdds/environment/ament_prefix_path.sh
+[9.197s] -- Installing: /tmp/candidate/install/drdds/share/drdds/environment/ament_prefix_path.dsv
+[9.197s] -- Installing: /tmp/candidate/install/drdds/share/drdds/environment/path.sh
+[9.198s] -- Installing: /tmp/candidate/install/drdds/share/drdds/environment/path.dsv
+[9.198s] -- Installing: /tmp/candidate/install/drdds/share/drdds/local_setup.bash
+[9.198s] -- Installing: /tmp/candidate/install/drdds/share/drdds/local_setup.sh
+[9.198s] -- Installing: /tmp/candidate/install/drdds/share/drdds/local_setup.zsh
+[9.198s] -- Installing: /tmp/candidate/install/drdds/share/drdds/local_setup.dsv
+[9.199s] -- Installing: /tmp/candidate/install/drdds/share/drdds/package.dsv
+[9.199s] -- Installing: /tmp/candidate/install/drdds/share/ament_index/resource_index/packages/drdds
+[9.200s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cExport.cmake
+[9.200s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cExport-noconfig.cmake
+[9.200s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cExport.cmake
+[9.201s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[9.201s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cExport.cmake
+[9.201s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[9.201s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cExport.cmake
+[9.201s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cExport-noconfig.cmake
+[9.202s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_cppExport.cmake
+[9.202s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cppExport.cmake
+[9.202s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/export_drdds__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[9.202s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cppExport.cmake
+[9.203s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[9.203s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cppExport.cmake
+[9.203s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/drdds__rosidl_typesupport_cppExport-noconfig.cmake
+[9.203s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_pyExport.cmake
+[9.204s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/export_drdds__rosidl_generator_pyExport-noconfig.cmake
+[9.204s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/rosidl_cmake-extras.cmake
+[9.204s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/ament_cmake_export_dependencies-extras.cmake
+[9.204s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/ament_cmake_export_include_directories-extras.cmake
+[9.205s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/ament_cmake_export_libraries-extras.cmake
+[9.205s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/ament_cmake_export_targets-extras.cmake
+[9.205s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[9.205s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[9.206s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/rosidl_cmake_aggregate_target-extras.cmake
+[9.206s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/drddsConfig.cmake
+[9.206s] -- Installing: /tmp/candidate/install/drdds/share/drdds/cmake/drddsConfig-version.cmake
+[9.206s] -- Installing: /tmp/candidate/install/drdds/share/drdds/package.xml
+[9.209s] Invoked command in '/tmp/candidate/build/drdds' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /tmp/candidate/build/drdds

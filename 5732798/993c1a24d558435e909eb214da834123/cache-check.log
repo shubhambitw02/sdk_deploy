@@ -1,0 +1,25 @@
+ba1ee7786dd161aeb9d54d2218cba45acebafb739f78e8313c7f825510172d6d  /tmp/s10-build.patch
+4b63ee9ff1e574b39619c2d49e6bc79471ce7cfda0b79ab2c4e6c9a696c56ede  install/s10_sdk_deploy/lib/s10_sdk_deploy/rl_deploy
+PASS no objects on unchanged rebuild
+PASS rapid 80-81-82-80 edits, restored hash and same-timestamp install repair
+PASS colcon recovered missing workspace setup
+PASS moved cache rejected
+PASS updating the lookup helper reconfigures once
+PASS failed package check preserved old install, successful retry installed new link
+PASS C++ launcher, helper and original generator dependencies
+[  5%] Generating C++ code for ROS interfaces
+PASS template helper change regenerates C++ once
+build/drdds/CMakeFiles/drdds__rosidl_generator_c.dir/Unity/unity_0_c.c.o
+build/drdds/CMakeFiles/drdds__rosidl_generator_py.dir/Unity/unity_0_c.c.o
+build/drdds/CMakeFiles/drdds__rosidl_typesupport_c.dir/Unity/unity_0_cxx.cxx.o
+build/drdds/CMakeFiles/drdds__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/drdds/_drdds_s.ep.rosidl_typesupport_c.c.o
+build/drdds/CMakeFiles/drdds__rosidl_typesupport_cpp.dir/Unity/unity_0_cxx.cxx.o
+build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_c.dir/Unity/unity_0_cxx.cxx.o
+build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/drdds/_drdds_s.ep.rosidl_typesupport_fastrtps_c.c.o
+build/drdds/CMakeFiles/drdds__rosidl_typesupport_fastrtps_cpp.dir/Unity/unity_0_cxx.cxx.o
+build/drdds/CMakeFiles/drdds__rosidl_typesupport_introspection_c.dir/Unity/unity_0_c.c.o
+build/drdds/CMakeFiles/drdds__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/drdds/_drdds_s.ep.rosidl_typesupport_introspection_c.c.o
+build/drdds/CMakeFiles/drdds__rosidl_typesupport_introspection_cpp.dir/Unity/unity_0_cxx.cxx.o
+build/drdds/s10/CMakeFiles/transport.dir/Unity/unity_0_cxx.cxx.o
+5fd4c0cefbbfe000043daaa650768e69ee0c2dc525599ee416d33f9045a706a9  install/s10_sdk_deploy/lib/s10_sdk_deploy/rl_deploy
+PASS new installed field, C++ and Python, executable reinstalled

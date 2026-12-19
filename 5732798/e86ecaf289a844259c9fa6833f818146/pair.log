@@ -1,0 +1,36 @@
+ba1ee7786dd161aeb9d54d2218cba45acebafb739f78e8313c7f825510172d6d  /tmp/s10-build.patch
+Linux 6.6.87.2-microsoft-standard-WSL2 x86_64
+11.4.0
+cmake version 3.22.1
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+ROS humble, -j8, CCACHE_DISABLE=1
+600000 100000
+10737418240
+Build order: candidate original
+candidate clean 11113 ms
+18 /tmp/evidence/candidate/clean.objects
+2cfdc38a8abfe2dd9c6af6aea9f8a2b54d3f6e723bc2c4879373cd778917003f  install/s10_sdk_deploy/lib/s10_sdk_deploy/rl_deploy
+    {81.f, 80.f, 80.f, 0.f},  // kp
+    {2.25f, 2.f, 2.f, 0.8f},    // kd
+candidate gains 606 ms
+1 /tmp/evidence/candidate/gains.objects
+4ddc147384d85e88ca1b1b7c79c4ccef0631e6e61606e83cc44aad9bffbcd78f  install/s10_sdk_deploy/lib/s10_sdk_deploy/rl_deploy
+build/front/CMakeFiles/front.dir/run_policy/s10_gains.cpp.o
+original clean 56633 ms
+177 /tmp/evidence/original/clean.objects
+2b3c980b5f497d15072afaeffca807432fb282c0226e87f2251fcb3d07877029  install/s10_sdk_deploy/lib/s10_sdk_deploy/rl_deploy
+        kp_ = Vec4f(81, 80, 80, 0.).replicate(4, 1);
+        kd_ = Vec4f(2.25, 2, 2, 0.8).replicate(4, 1);
+original gains 39389 ms
+1 /tmp/evidence/original/gains.objects
+738b47cae5fda0e237210e11b9f15ba8ff20a9ff288e7a8480e3c13c977e68f0  install/s10_sdk_deploy/lib/s10_sdk_deploy/rl_deploy
+build/s10_sdk_deploy/CMakeFiles/rl_deploy.dir/main.cpp.o
+original decoded 22 samples from candidate
+candidate decoded 22 samples from original
+MATCH serialization.log 22
+MATCH installed.txt 548
+MATCH symbols.txt 1574
+MATCH links.txt 36
+MATCH headers.txt 341
+MATCH generated.txt 479

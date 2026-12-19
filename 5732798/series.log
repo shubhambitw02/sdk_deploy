@@ -1,0 +1,23 @@
+affb238850994f2c9d207ec790917844 clean 82.259% reduction 80% PASS 85% MISS 90% MISS
+affb238850994f2c9d207ec790917844 gains 98.460% reduction 90% PASS 98% PASS
+ae4af371f75a4b5da2ba9d39973cd769 clean 81.616% reduction 80% PASS 85% MISS 90% MISS
+ae4af371f75a4b5da2ba9d39973cd769 gains 98.450% reduction 90% PASS 98% PASS
+d10903077fb54e0d943735da0c068a93 clean 82.151% reduction 80% PASS 85% MISS 90% MISS
+d10903077fb54e0d943735da0c068a93 gains 98.453% reduction 90% PASS 98% PASS
+f50c57a74947466fbfeb77a0555ede8d clean 82.714% reduction 80% PASS 85% MISS 90% MISS
+f50c57a74947466fbfeb77a0555ede8d gains 98.475% reduction 90% PASS 98% PASS
+43fd0e99b5f043c996e96e7ea488ea43 clean 82.081% reduction 80% PASS 85% MISS 90% MISS
+43fd0e99b5f043c996e96e7ea488ea43 gains 98.557% reduction 90% PASS 98% PASS
+107f6cc111c44551adfa1bd02b63fa26 clean 84.373% reduction 80% PASS 85% MISS 90% MISS
+107f6cc111c44551adfa1bd02b63fa26 gains 98.483% reduction 90% PASS 98% PASS
+e86ecaf289a844259c9fa6833f818146 clean 80.376% reduction 80% PASS 85% MISS 90% MISS
+e86ecaf289a844259c9fa6833f818146 gains 98.461% reduction 90% PASS 98% PASS
+42b7b342bb1f4967be9fb45bd06197ea clean 82.120% reduction 80% PASS 85% MISS 90% MISS
+42b7b342bb1f4967be9fb45bd06197ea gains 98.455% reduction 90% PASS 98% PASS
+993c1a24d558435e909eb214da834123 clean 81.141% reduction 80% PASS 85% MISS 90% MISS
+993c1a24d558435e909eb214da834123 gains 98.498% reduction 90% PASS 98% PASS
+clean reduction >= 80% in 9/9
+clean reduction >= 85% in 0/9
+clean reduction >= 90% in 0/9
+gains reduction >= 90% in 9/9
+gains reduction >= 98% in 9/9

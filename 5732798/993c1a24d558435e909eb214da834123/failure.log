@@ -1,0 +1,31 @@
+Rebuilding configured S10 workspace
+Consolidate compiler generated dependencies of target front
+[  2%] Built target drdds_batch
+[  5%] Built target drdds__cpp
+[ 20%] Building CXX object CMakeFiles/front.dir/main.cpp.o
+/tmp/candidate/src/S10_sdk_deploy/main.cpp:1:2: error: #error S10_expected_compile_failure
+    1 | #error S10_expected_compile_failure
+      |  ^~~~~
+gmake[2]: *** [CMakeFiles/front.dir/build.make:90: CMakeFiles/front.dir/main.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/front.dir/all] Error 2
+gmake: *** [Makefile:101: all] Error 2
+[ 10%] Built target interface
+[ 10%] Built target ament_cmake_python_copy_drdds
+[ 13%] Built target transport
+[ 16%] Built target drdds__rs
+[ 24%] Built target drdds__rosidl_generator_c
+[ 32%] Built target drdds__rosidl_typesupport_fastrtps_cpp
+[ 40%] Built target drdds__rosidl_typesupport_introspection_cpp
+[ 48%] Built target drdds__rosidl_typesupport_cpp
+The S10 controller build failed or was interrupted.
+gmake[2]: *** [s10/CMakeFiles/wait_objects.dir/build.make:70: s10/CMakeFiles/wait_objects] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:731: s10/CMakeFiles/wait_objects.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+running egg_info
+writing drdds.egg-info/PKG-INFO
+writing dependency_links to drdds.egg-info/dependency_links.txt
+writing top-level names to drdds.egg-info/top_level.txt
+reading manifest file 'drdds.egg-info/SOURCES.txt'
+writing manifest file 'drdds.egg-info/SOURCES.txt'
+[ 48%] Built target ament_cmake_python_build_drdds_egg
+gmake: *** [Makefile:146: all] Error 2

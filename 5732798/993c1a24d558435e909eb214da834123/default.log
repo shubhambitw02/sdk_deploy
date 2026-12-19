@@ -1,0 +1,15 @@
+[INFO] [1797676660.585584359] [mujoco_simulation]: [INFO] Track progress enabled: 33 waypoints, radius=0.200m, distance_mode=xy
+[INFO] [1797676660.586138482] [mujoco_simulation]: [INFO] MuJoCo MJCF loaded: /tmp/candidate/src/S10_sdk_deploy/S10_description/s10_mjcf/mjcf/S10_track.xml
+[INFO] [1797676660.586906115] [mujoco_simulation]: [INFO] MuJoCo model loaded, dof = 16
+SIGTERM during RL control exit 0
+PASS installed node + simulated ROS loopback 993 commands, 150 ramp, 20 steady, kp/kd 80.0 2.0
+[INFO] [1797676672.284795405] [mujoco_simulation]: [INFO] Track progress enabled: 33 waypoints, radius=0.200m, distance_mode=xy
+[INFO] [1797676672.285367730] [mujoco_simulation]: [INFO] MuJoCo MJCF loaded: /tmp/candidate/src/S10_sdk_deploy/S10_description/s10_mjcf/mjcf/S10_track.xml
+[INFO] [1797676672.286438076] [mujoco_simulation]: [INFO] MuJoCo model loaded, dof = 16
+SIGTERM during RL control exit 0
+PASS installed node + simulated ROS loopback 993 commands, 150 ramp, 20 steady, kp/kd 80.0 2.0
+[INFO] [1797676684.000977452] [mujoco_simulation]: [INFO] Track progress enabled: 33 waypoints, radius=0.200m, distance_mode=xy
+[INFO] [1797676684.001725384] [mujoco_simulation]: [INFO] MuJoCo MJCF loaded: /tmp/candidate/src/S10_sdk_deploy/S10_description/s10_mjcf/mjcf/S10_track.xml
+[INFO] [1797676684.002386513] [mujoco_simulation]: [INFO] MuJoCo model loaded, dof = 16
+SIGTERM during lie-down exit 0
+PASS installed node + simulated ROS loopback 995 commands, 150 ramp, 20 steady, kp/kd 80.0 2.0

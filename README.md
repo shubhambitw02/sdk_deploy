@@ -1,5 +1,9 @@
 # S10 build and simulation measurements
 
+**[Latest results for 5732798](5732798/README.md)** — All nine paired x86 comparisons met both time limits. Hardware verification is pending.
+
+## Original four comparisons for 0c94d97
+
 [Source and tests](https://github.com/shubhambitw02/sdk_deploy/tree/0c94d977c816145d40d1d99a67af0eff275f25f0) · [DEEP Robotics task 2](https://developer.deeprobotics.cn/community/t/2-10-000-s10-sdk/337)
 
 Both six-job runs with the original built first passed both local thresholds. The six-job and eight-job runs with the candidate built first missed the clean threshold. All four gain edits passed. Build order, OS file caches and host load were not isolated from one another. The local clean speedup is variable. A controlled same-robot comparison is still needed.

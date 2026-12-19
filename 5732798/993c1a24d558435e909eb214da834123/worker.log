@@ -1,0 +1,3 @@
+The S10 compiler group exited without completing.
+The S10 compiler group exited without completing.
+PASS dead worker before configuration or completion returns 1, completion markers return 0
